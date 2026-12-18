@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18 11:25:43",
+ "generated_at": "2026-12-19 00:59:02",
  "base_date": "2026-11-12",
  "stale": {
-  "weekdays_behind": 25,
-  "checked_until": "2026-12-17"
+  "weekdays_behind": 26,
+  "checked_until": "2026-12-18"
  },
  "fetch_log": [
   {
