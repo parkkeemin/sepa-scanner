@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19 00:59:02",
+ "generated_at": "2026-12-21 11:11:45",
  "base_date": "2026-11-12",
  "stale": {
   "weekdays_behind": 26,
-  "checked_until": "2026-12-18"
+  "checked_until": "2026-12-20"
  },
  "fetch_log": [
+  {
+   "date": "20261221",
+   "result": "KRX 응답 비어 있음(휴장 또는 미반영)"
+  },
   {
    "date": "20261218",
    "result": "KRX 응답 비어 있음(휴장 또는 미반영)"
@@ -32,10 +36,6 @@
   },
   {
    "date": "20261210",
-   "result": "KRX 응답 비어 있음(휴장 또는 미반영)"
-  },
-  {
-   "date": "20261209",
    "result": "KRX 응답 비어 있음(휴장 또는 미반영)"
   }
  ],
